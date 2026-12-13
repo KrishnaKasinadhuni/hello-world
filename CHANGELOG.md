@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+- **[security]**: Resolved all 121 open GitHub Dependabot alerts across 7 manifests:
+  - `frontend/`: updated `axios`, `http-proxy-middleware`, and transitive overrides (`body-parser`, `brace-expansion`, `colord`, `compression`, `cross-spawn`, `css-what`, `fast-uri`, `follow-redirects`, `glob`, `js-yaml`, `launch-editor`, `minimatch`, `postcss-selector-parser`, `proxy-addr`, `qs`, `serialize-javascript`, `shell-quote`, `source-map-js`, `svgo`, `terser`, `webpack-dev-middleware`, `websocket-driver`, `ws`).
+  - `services/nodejs/imageClassification/`: removed unused `@hapi/joi` dependency/import and updated `axios`, `sharp`, `@hapi/content`, `brace-expansion`, `fast-xml-parser`, `follow-redirects`, and `qs`.
+  - `cdk-patterns/` & `reverse-image-search-aws/infrastructure/`: upgraded `aws-cdk`, `aws-cdk-lib`, and `jest` (`^30.5.2`) and updated `brace-expansion`, `cross-spawn`, `glob`, `js-yaml`, and `minimatch` overrides.
+  - `services/blockchain/client/`: updated `source-map-js` to `1.3.0`.
+  - `services/blockchain/node/`: updated `rustls` to `0.23.49` in `Cargo.lock`.
+  - `services/python/configManager/`: removed unused `python-jose` from `requirements.txt`.
+
 ## [0.4.0] - 2026-10-31
 
 ### Added

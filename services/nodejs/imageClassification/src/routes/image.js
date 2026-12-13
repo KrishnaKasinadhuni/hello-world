@@ -1,4 +1,3 @@
-const Joi = require('@hapi/joi');
 const imageService = require('../services/imageService');
 const config = require('../config/config');
 
