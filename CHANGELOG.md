@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Security
+- **[security]**: Resolved 11 follow-up GitHub Dependabot alerts across 4 manifests:
+  - `frontend/`: added `domutils@^4.1.0` override and updated `semver` (`6.3.2` / `7.8.6`).
+  - `services/blockchain/client/`: upgraded `vite` to `^6.4.6` and updated `semver` to `6.3.2`.
+  - `cdk-patterns/` & `reverse-image-search-aws/infrastructure/`: updated `semver` (`6.3.2` / `7.8.6`).
 - **[security]**: Resolved all 121 open GitHub Dependabot alerts across 7 manifests:
   - `frontend/`: updated `axios`, `http-proxy-middleware`, and transitive overrides (`body-parser`, `brace-expansion`, `colord`, `compression`, `cross-spawn`, `css-what`, `fast-uri`, `follow-redirects`, `glob`, `js-yaml`, `launch-editor`, `minimatch`, `postcss-selector-parser`, `proxy-addr`, `qs`, `serialize-javascript`, `shell-quote`, `source-map-js`, `svgo`, `terser`, `webpack-dev-middleware`, `websocket-driver`, `ws`).
   - `services/nodejs/imageClassification/`: removed unused `@hapi/joi` dependency/import and updated `axios`, `sharp`, `@hapi/content`, `brace-expansion`, `fast-xml-parser`, `follow-redirects`, and `qs`.
