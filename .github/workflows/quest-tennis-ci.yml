@@ -213,7 +213,7 @@ jobs:
 
       - name: Upload Quest 3 APK to Google Cloud Storage
         if: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER != '' && vars.GCS_QUEST_TENNIS_BUCKET != '' }}
-        uses: google-github-actions/upload-cloud-storage@v3
+        uses: google-github-actions/upload-cloud-storage@v4
         with:
           path: build/Android
           destination: ${{ env.GCS_ARTIFACT_BUCKET }}/quest-tennis-trainer/${{ github.sha }}
